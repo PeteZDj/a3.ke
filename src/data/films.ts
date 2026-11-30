@@ -1,10 +1,9 @@
-import { kuzaFilms } from './kuzaFilms';
 import type { Film } from '../types';
 
 // A3 Studios catalogue. Original Kenyan cinema — bold, contemporary, rooted in place.
 // Posters/backdrops: /public/images/<kind>/<slug>.webp (magi, compressed) with .svg build fallback.
 
-const studioTitles: Film[] = [
+export const films: Film[] = [
   {
     slug: 'three-men-one-politician',
     title: '3 Men & 1 Politician',
@@ -589,10 +588,8 @@ const studioTitles: Film[] = [
   },
 ];
 
-export const films = [...kuzaFilms, ...studioTitles.filter(f => f.kind !== 'Film' || f.ai || f.animation)];
-
 export const getFilm = (slug: string): Film | undefined =>
-  films.find((f) => f.slug === slug) ?? studioTitles.find((f) => f.slug === slug);
+  films.find((f) => f.slug === slug);
 
 export const featuredFilms = (): Film[] => films.filter((f) => f.featured);
 

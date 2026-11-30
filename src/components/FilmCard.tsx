@@ -28,7 +28,7 @@ export function FilmCard({ film, onPlay }: { film: Film; onPlay?: (f: Film) => v
         <div className="card-preview">
           <div className="card-preview-media">
             <Poster film={film} className="card-preview-img" />
-            <span className="card-preview-trailer"><Play /> {film.kuzaId ? 'Kuza' : 'Trailer'}</span>
+            <span className="card-preview-trailer"><Play /> Trailer</span>
           </div>
           <div className="card-preview-body">
             <div className="card-preview-actions">

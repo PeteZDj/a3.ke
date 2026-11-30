@@ -59,7 +59,7 @@ export function Hero({ films, onPlay }: { films: Film[]; onPlay: (f: Film) => vo
             <div className="hero-actions">
               <button className="hero-play" onClick={() => onPlay(film)} aria-label={`Watch the ${film.title} trailer`}>
                 <span className="hero-play-btn"><Play /></span>
-                <span className="hero-play-label">{film.kuzaId ? 'View on Kuza' : 'Watch the Trailer'}</span>
+                <span className="hero-play-label">Watch the Trailer</span>
               </button>
               <Link className="btn btn-gold hero-watchnow" to={`/film/${film.slug}`}>
                 <Play /> Watch Now

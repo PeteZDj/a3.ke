@@ -19,10 +19,7 @@ export interface FilmAward {
   event: string;   // e.g. "FESPACO 2025"
 }
 
-export const kuzaLink = (film: Film) => `https://kuza.ke/film/${film.kuzaId}-${film.slug}`;
-
 export interface Film {
-  kuzaId?: number;
   slug: string;
   title: string;
   year: number;

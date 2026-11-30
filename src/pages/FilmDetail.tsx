@@ -2,7 +2,6 @@ import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { getFilm, relatedFilms } from '../data/films';
 import { filmCrew, filmDetails, filmEpisodes, filmScore, filmAccess, filmBTS } from '../data/filmMeta';
-import { kuzaLink } from '../types';
 import type { Film } from '../types';
 import { Backdrop } from '../components/Backdrop';
 import { FilmRow } from '../components/FilmRow';
@@ -41,26 +40,6 @@ export default function FilmDetail() {
       </div>
     );
   }
-
-  if (film.kuzaId) return (
-    <section className="section-tight" style={{ paddingTop: 'calc(var(--nav-h) + 40px)' }}>
-      <div className="container">
-        <Link className="link" to="/films">← All films</Link>
-        <div className="page-hero" style={{ marginBlock: 24 }}>
-          <div className="page-hero-bg"><Backdrop film={film} /></div><div className="page-hero-scrim" />
-          <div className="container page-hero-inner">
-            <div className="kicker">Kuza film collection</div><h1>{film.title}</h1>
-            <p>{[film.year, film.runtime, film.rating, ...film.genres].join(' · ')}</p>
-            <p className="page-hero-logline">{film.logline}</p>
-            <a className="btn btn-primary" href={kuzaLink(film)}>Open film on Kuza ↗</a>
-          </div>
-        </div>
-        <h2>About the film</h2><p>{film.synopsis}</p><p>Directed by {film.director} · {film.language}</p>
-        <h2 style={{ marginTop: 32 }}>Cast and crew</h2>
-        <ul>{film.crew?.map(c => <li key={c.name + c.role}>{c.name} · {c.role}</li>)}</ul>
-      </div>
-    </section>
-  );
 
   const related = relatedFilms(film);
   const crew = filmCrew(film);
