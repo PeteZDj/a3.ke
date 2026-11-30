@@ -35,7 +35,7 @@ export function PageHero({
         <p className="page-hero-logline">{film.logline}</p>
         <div className="hero-actions">
           <button className="btn btn-primary" onClick={() => onPlay(film)}>
-            <Play /> Watch Trailer
+            <Play /> {film.kuzaId ? 'View on Kuza' : 'Watch Trailer'}
           </button>
           <Link className="btn btn-ghost" to={`/film/${film.slug}`}>
             <Info /> More Info

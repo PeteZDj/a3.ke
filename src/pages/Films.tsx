@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { byKind, allGenres } from '../data/films';
+import { byKind } from '../data/films';
 import type { Film } from '../types';
 import { FilmCard } from '../components/FilmCard';
 import { TrailerModal } from '../components/TrailerModal';
@@ -22,7 +22,7 @@ export default function Films() {
   }, []);
 
   const allFilms = useMemo(() => byKind('Film'), []);
-  const genres = useMemo(() => ['All', ...allGenres()], []);
+  const genres = useMemo(() => ['All', ...Array.from(new Set(allFilms.flatMap(f => f.genres))).sort()], [allFilms]);
   const streamingCount = useMemo(() => allFilms.filter((f) => f.status === 'Now Streaming').length, [allFilms]);
   const upcomingCount = useMemo(() => allFilms.filter((f) => f.status !== 'Now Streaming').length, [allFilms]);
   const featured = useMemo(() => allFilms.find((f) => f.featured) ?? allFilms[0], [allFilms]);
@@ -43,24 +43,23 @@ export default function Films() {
 
   return (
     <>
-      {featured && <PageHero film={featured} kicker="A3 Original Films" onPlay={setTrailer} />}
+      {featured && <PageHero film={featured} kicker="The Kuza film collection" onPlay={setTrailer} />}
 
       <div className="section-tight" style={{ paddingTop: 'clamp(28px,4vw,44px)' }}>
-        <Top10Row title="Top 10 films this week" films={top10} />
+        <Top10Row title="Explore the collection" films={top10} />
       </div>
 
       <section className="section-tight">
         <div className="container">
           <Reveal>
             <div className="kicker">The A3 Catalogue</div>
-            <h2 style={{ fontSize: 'clamp(26px,4vw,42px)', margin: '10px 0 12px' }}>Every story we tell</h2>
+            <h2 style={{ fontSize: 'clamp(26px,4vw,42px)', margin: '10px 0 12px' }}>Films on Kuza</h2>
             <p style={{ color: 'var(--ink-soft)', maxWidth: 640, fontSize: 17 }}>
-              Bold originals, binge-worthy series and unflinching documentaries — all developed, shot and finished in
-              Kenya, for the world. Rich neo-noir, sweeping survival epics, coming-of-age drama and Afrofuturist adventure.
+              Browse the Kuza catalogue by genre, meet the credited filmmakers, and open each title on Kuza.
             </p>
             <StatsBar
               items={[
-                { value: `${allFilms.length}`, label: 'Original films' },
+                { value: `${allFilms.length}`, label: 'Films' },
                 { value: `${streamingCount}`, label: 'Now streaming' },
                 { value: `${upcomingCount}`, label: 'Coming soon' },
                 { value: `${genres.length - 1}`, label: 'Genres' },

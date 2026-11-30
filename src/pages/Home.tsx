@@ -95,7 +95,7 @@ export default function Home() {
       <div className="section-tight" style={{ paddingTop: 'clamp(24px,4vw,44px)' }}>
         <FilmRow title="Now Streaming" films={byStatus('Now Streaming').filter((f) => f.kind === 'Film' || f.kind === 'Series' || f.kind === 'Documentary')} to="/films" onPlay={setTrailer} />
         <Top10Row title="Top 10 in Kenya today" films={top10} />
-        <FilmRow title="A3 Originals" films={byKind('Film')} to="/films" onPlay={setTrailer} />
+        <FilmRow title="Films on Kuza" films={byKind('Film')} to="/films" onPlay={setTrailer} />
         <FilmRow title="Series & Documentaries" films={[...byKind('Series'), ...byKind('Documentary')]} to="/series" onPlay={setTrailer} />
         <FilmRow title="Commercial & Video" films={byKind('Commercial')} to="/commercial" onPlay={setTrailer} />
         <FilmRow title="Sport Coverage" films={byKind('Sport')} to="/sport" onPlay={setTrailer} />

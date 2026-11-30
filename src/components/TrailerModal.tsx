@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { kuzaLink } from '../types';
 import type { Film } from '../types';
 import { Backdrop } from './Backdrop';
 import { Play, Close } from './Icons';
@@ -27,11 +28,11 @@ export function TrailerModal({ film, onClose }: { film: Film | null; onClose: ()
           <Close />
         </button>
         <div className="modal-body">
-          <button className="modal-play" aria-label="Play trailer">
+          {film.kuzaId ? <a className="btn btn-primary" href={kuzaLink(film)}>Open film on Kuza ↗</a> : <button className="modal-play" aria-label="Play trailer">
             <Play />
-          </button>
+          </button>}
           <h3>{film.title}</h3>
-          <p>{film.trailerNote ?? 'Official trailer premieres soon on A3.'}</p>
+          <p>{film.kuzaId ? film.logline : film.trailerNote ?? 'Official trailer premieres soon on A3.'}</p>
         </div>
       </div>
     </div>
