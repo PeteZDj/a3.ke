@@ -103,7 +103,7 @@ export function SearchModal({ open, onClose }: { open: boolean; onClose: () => v
                   loading="lazy"
                   onError={(e) => {
                     const img = e.currentTarget;
-                    if (img.src.endsWith('.webp')) img.src = img.src.replace('.webp', '.svg');
+                    if (img.src.includes('.webp')) img.src = img.src.replace(/\.webp(\?.*)?$/, '.svg');
                   }}
                 />
               </span>

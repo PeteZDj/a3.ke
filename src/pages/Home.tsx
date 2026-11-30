@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import type { Film } from '../types';
-import { featuredFilms, byStatus, byKind, films, aiFilms } from '../data/films';
+import { featuredFilms, byStatus, byKind, films, aiFilms, animatedFilms } from '../data/films';
 import { personByName } from '../data/people';
 import { PORTRAIT } from '../types';
 import { Hero } from '../components/Hero';
@@ -44,9 +44,9 @@ const collective = [
   { name: 'Pete Njagi', role: 'Studio Head · Director', accent: '#e50914' },
   { name: 'Hopeking Muchira', role: 'Head of Film', accent: '#b20710' },
   { name: 'Diana Gakuya', role: 'Head of Production', accent: '#7c3aed' },
-  { name: 'Otieno Odhiambo', role: 'Head of Documentary', accent: '#0891b2' },
-  { name: 'Sanaa Kariuki', role: 'Head of Series', accent: '#db2777' },
-  { name: 'Tunda Omondi', role: 'Director of Photography', accent: '#ea580c' },
+  { name: 'Dennis Githua', role: 'Head of Documentary', accent: '#0891b2' },
+  { name: 'Philip Njagi', role: 'Staff Writer', accent: '#059669' },
+  { name: 'Ron Mathai', role: 'Head of Post-Production', accent: '#0d9488' },
 ];
 
 const clients = ['Safaricom', 'Equity Bank', 'Tusker', 'UNICEF', 'Gor Mahia FC', 'Kenya Sevens', 'Kenya Airways', 'Naivas'];
@@ -115,6 +115,22 @@ export default function Home() {
           </Reveal>
         </div>
         <FilmRow title="" films={aiFilms()} onPlay={setTrailer} />
+      </section>
+
+      {/* Animation Originals band */}
+      <section className="ai-band">
+        <div className="container">
+          <Reveal>
+            <div className="section-head ai-band-head">
+              <div>
+                <div className="kicker ai-band-kicker"><Layers /> Hand-crafted, frame by frame</div>
+                <h2 style={{ marginTop: 10 }}>A3 Animation Originals</h2>
+              </div>
+              <Link className="link" to="/animation">Explore Animation <ArrowRight style={{ width: 16, height: 16 }} /></Link>
+            </div>
+          </Reveal>
+        </div>
+        <FilmRow title="" films={animatedFilms()} onPlay={setTrailer} />
       </section>
 
       {/* what we do */}

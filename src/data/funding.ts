@@ -82,7 +82,7 @@ export interface FundingProfile {
 //  Anything omitted here is generated deterministically by getFunding().
 // ============================================================================
 export const fundingSeed: Record<string, Partial<FundingProfile>> = {
-  'nairobi-after-dark': {
+  'goldenberg-the-observation': {
     budget: 18_400_000,
     fundingGoal: 18_400_000,
     fundingRaised: 18_400_000,
@@ -93,18 +93,18 @@ export const fundingSeed: Record<string, Partial<FundingProfile>> = {
     budgetBreakdown: { preProduction: 3_800_000, production: 9_200_000, postProduction: 5_400_000 },
     splits: [
       { role: 'Director', name: 'Pete Njagi', pct: 22 },
-      { role: 'Lead Cast', name: 'Neema Achieng', pct: 16 },
-      { role: 'Screenplay', name: 'Halima Hassan', pct: 12 },
+      { role: 'Lead Cast', name: 'Jabari Mutua', pct: 16 },
+      { role: 'Screenplay', name: 'Pete Njagi', pct: 12 },
       { role: 'Producer', name: 'Diana Gakuya', pct: 9 },
-      { role: 'Cinematographer', name: 'Tunda Omondi', pct: 8 },
-      { role: 'Editor', name: 'Sanaa Kariuki', pct: 7 },
-      { role: 'Supporting Cast', name: 'Otieno Odhiambo', pct: 6 },
+      { role: 'Cinematographer', name: 'Zawadi Mwangi', pct: 8 },
+      { role: 'Editor', name: 'Collins Barasa', pct: 7 },
+      { role: 'Supporting Cast', name: 'Sanaa Kariuki', pct: 6 },
       { role: 'Cast & Production Team', name: 'A3 ensemble', pct: 5 },
     ],
     timeline: [
       { phase: 'Development & Funding', date: 'Jan 2024', done: true, note: 'Script locked; funded on Kuza Film Club in 26 days.' },
-      { phase: 'Pre-Production', date: 'Mar 2024', done: true, note: 'Casting, locations scouted across Westlands & Industrial Area.' },
-      { phase: 'Principal Photography', date: 'May 2024', done: true, note: '31-day night shoot, ARRI Alexa Mini, anamorphic.' },
+      { phase: 'Pre-Production', date: 'Mar 2024', done: true, note: 'Casting, 1992 period build, locations scouted in the Mara & Nairobi CBD.' },
+      { phase: 'Principal Photography', date: 'May 2024', done: true, note: '31-day shoot, ARRI Alexa Mini, anamorphic.' },
       { phase: 'Post-Production', date: 'Aug 2024', done: true, note: 'Edit, grade, Dolby Atmos mix — finished in-house.' },
       { phase: 'Release & Distribution', date: 'Feb 2025', done: true, note: 'Premiered on a3.ke; splits paid to crew wallets.' },
     ],
@@ -120,7 +120,7 @@ export const fundingSeed: Record<string, Partial<FundingProfile>> = {
     views: 37_800,
   },
 
-  'maridadi': {
+  'dj-afro-to-madagascar': {
     budget: 28_500_000,
     fundingGoal: 28_500_000,
     fundingRaised: 28_500_000,
@@ -153,7 +153,7 @@ export const fundingSeed: Record<string, Partial<FundingProfile>> = {
   },
 
   // A title still raising / in production
-  'harambee': {
+  'three-men-one-politician': {
     budget: 32_000_000,
     fundingGoal: 32_000_000,
     fundingRaised: 24_600_000,
@@ -162,7 +162,7 @@ export const fundingSeed: Record<string, Partial<FundingProfile>> = {
     revenue: 0,
     views: 0,
   },
-  'ziwa': {
+  'first-kenyan-into-space': {
     budget: 19_500_000,
     fundingGoal: 19_500_000,
     fundingRaised: 8_900_000,

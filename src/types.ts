@@ -54,8 +54,10 @@ export interface Film {
   platforms?: string[];
 }
 
-export const POSTER = (slug: string) => `/images/posters/${slug}.webp`;
+// __ART_BUILD__ changes every build, so browsers/CDN always fetch the current
+// poster/backdrop bytes instead of serving a stale cache under the same filename.
+export const POSTER = (slug: string) => `/images/posters/${slug}.webp?v=${__ART_BUILD__}`;
 export const POSTER_SVG = (slug: string) => `/images/posters/${slug}.svg`;
-export const BACKDROP = (slug: string) => `/images/backdrops/${slug}.webp`;
+export const BACKDROP = (slug: string) => `/images/backdrops/${slug}.webp?v=${__ART_BUILD__}`;
 export const BACKDROP_SVG = (slug: string) => `/images/backdrops/${slug}.svg`;
-export const PORTRAIT = (slug: string) => `/images/people/${slug}.webp`;
+export const PORTRAIT = (slug: string) => `/images/people/${slug}.webp?v=${__ART_BUILD__}`;

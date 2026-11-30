@@ -7,6 +7,7 @@ import { StatsBar } from '../components/PageExtras';
 
 const groups: { kind: string; label: string }[] = [
   { kind: 'Director', label: 'Directors & studio leads' },
+  { kind: 'Writer', label: 'Writers' },
   { kind: 'Cinematographer', label: 'Camera' },
   { kind: 'Actor', label: 'Cast' },
 ];

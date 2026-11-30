@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Logo } from './Logo';
-import { Instagram, Youtube, Twitter, Linkedin, ArrowRight, Pin } from './Icons';
+import { Instagram, Youtube, Twitter, Linkedin, ArrowRight, Pin, Phone } from './Icons';
 import { useAuth } from '../context/AuthContext';
 
 export function Footer() {
@@ -73,6 +73,11 @@ export function Footer() {
             <Link to="/contact">Careers</Link>
             <Link to="/contact">Submit a Script</Link>
             <Link to="/contact">Partnerships</Link>
+            <a href="https://docall.app/a3.ke" target="_blank" rel="noopener noreferrer"
+              style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
+              <Phone />
+              <span>Call us on <u>docall.app/a3.ke</u></span>
+            </a>
           </div>
         </div>
 

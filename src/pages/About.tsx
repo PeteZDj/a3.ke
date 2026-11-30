@@ -30,9 +30,9 @@ const team = [
   { name: 'Pete Njagi', role: 'Studio Head', accent: '#3b82f6' },
   { name: 'Hopeking Muchira', role: 'Head of Film', accent: '#f59e0b' },
   { name: 'Diana Gakuya', role: 'Head of Production', accent: '#d97706' },
-  { name: 'Otieno Odhiambo', role: 'Head of Documentary', accent: '#ea580c' },
-  { name: 'Sanaa Kariuki', role: 'Head of Series', accent: '#db2777' },
-  { name: 'Tunda Omondi', role: 'Director of Photography', accent: '#dc2626' },
+  { name: 'Dennis Githua', role: 'Head of Documentary', accent: '#ea580c' },
+  { name: 'Philip Njagi', role: 'Staff Writer', accent: '#059669' },
+  { name: 'Ron Mathai', role: 'Head of Post-Production', accent: '#0d9488' },
 ];
 
 const timeline = [

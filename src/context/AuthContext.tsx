@@ -65,8 +65,8 @@ function welcomePack(name: string): AppNotification[] {
     { id: uid(), time: now - 3_600_000, read: false, kind: 'premiere', href: '/film/neon-savannah',
       title: 'New AI Original: Neon Savannah',
       body: 'A3\u2019s first fully AI-animated short is now streaming.' },
-    { id: uid(), time: now - 86_400_000, read: false, kind: 'funding', href: '/film/harambee',
-      title: 'Harambee is closing in on its funding goal',
+    { id: uid(), time: now - 86_400_000, read: false, kind: 'funding', href: '/film/three-men-one-politician',
+      title: '3 Men & 1 Politician is closing in on its funding goal',
       body: 'The 1963 independence epic is 77% funded on Kuza Film Club.' },
   ];
 }

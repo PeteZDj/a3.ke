@@ -1,7 +1,7 @@
 import { films } from './films';
 import type { Film } from '../types';
 
-export type PersonKind = 'Director' | 'Actor' | 'Cinematographer';
+export type PersonKind = 'Director' | 'Actor' | 'Cinematographer' | 'Writer';
 
 export interface Person {
   slug: string;
@@ -39,10 +39,22 @@ export const people: Person[] = [
     tags: ['Producing', 'Directing', 'Sci-Fi', 'AI Lab'],
   },
   {
-    slug: 'otieno-odhiambo', name: 'Otieno Odhiambo', role: 'Head of Documentary', kind: 'Director', based: 'Kisumu · Nairobi',
+    slug: 'dennis-githua', name: 'Dennis Githua', role: 'Head of Documentary', kind: 'Director', based: 'Kisumu · Nairobi',
     accent: '#ea580c',
-    bio: 'Otieno makes documentaries that move like music — observational, rhythmic and deeply local. A former sound recordist, he still cuts to the beat. He also composes original scores for A3 titles.',
+    bio: 'Dennis makes documentaries that move like music — observational, rhythmic and deeply local. A former sound recordist, he still cuts to the beat. He also composes original scores for A3 titles.',
     tags: ['Documentary', 'Music', 'Sound', 'Editing'],
+  },
+  {
+    slug: 'philip-njagi', name: 'Philip Njagi', role: 'Staff Writer', kind: 'Writer', based: 'Nairobi',
+    accent: '#059669',
+    bio: 'Philip writes the scripts other directors fight to shoot. Equally at home building a slow-burn thriller or finding the joke inside a family drama, he works with directors from first outline through final polish and has quietly shaped some of A3\'s most talked-about titles.',
+    tags: ['Screenwriting', 'Story', 'Drama', 'Comedy'],
+  },
+  {
+    slug: 'ron-mathai', name: 'Ron Mathai', role: 'Head of Post-Production', kind: 'Director', based: 'Nairobi',
+    accent: '#0d9488',
+    bio: 'Ron runs the room where every A3 title gets its final shape — grading, sound and picture lock all pass through him before a film is called finished. A colourist by training, he built the studio\'s in-house post pipeline from a single workstation into a full suite.',
+    tags: ['Colour', 'Post-Production', 'Finishing', 'Pipeline'],
   },
   {
     slug: 'sanaa-kariuki', name: 'Sanaa Kariuki', role: 'Head of Series', kind: 'Director', based: 'Nairobi',

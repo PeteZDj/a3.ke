@@ -26,13 +26,13 @@ export function Backdrop({
       decoding="async"
       onError={() => {
         setSrc((current) => {
-          if (current.endsWith('.webp') && current.includes('/images/backdrops/')) {
+          if (current.includes('.webp') && current.includes('/images/backdrops/')) {
             return BACKDROP_SVG(film.slug);
           }
           if (current.endsWith('.svg') && current.includes('/images/backdrops/')) {
             return POSTER(film.slug);
           }
-          if (current.endsWith('.webp') && current.includes('/images/posters/')) {
+          if (current.includes('.webp') && current.includes('/images/posters/')) {
             return POSTER_SVG(film.slug);
           }
           if (current.endsWith('.svg') && current.includes('/images/posters/')) {

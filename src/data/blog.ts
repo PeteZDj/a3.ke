@@ -26,15 +26,15 @@ export const blogCategories = [
 
 export const blogPosts: BlogPost[] = [
   {
-    slug: 'nairobi-after-dark-neon-look',
+    slug: 'three-men-one-politician-neon-look',
     title: 'Lighting Nairobi after dark: building our neon-noir look',
-    excerpt: 'How we turned Westlands rooftops and the Industrial Area into a rain-soaked neo-noir playground for A3\u2019s first thriller.',
+    excerpt: 'How we turned Westlands rooftops and the Industrial Area into a rain-soaked neo-noir playground for A3\u2019s first political thriller.',
     author: 'Tunda Omondi', authorRole: 'Director of Photography',
     date: '2025-06-18', readMins: 6, category: 'Craft', cover: '/images/blog/blog-01.webp',
     tags: ['Cinematography', 'Lighting', 'Neo-noir'],
     pullquote: 'The city already glows \u2014 our job was to shape that glow, not fight it.',
     body: [
-      'When we set out to shoot Nairobi After Dark, the brief was simple and terrifying: make the city itself the co-star. Nairobi at night is a riot of colour \u2014 matatu strips, shopfront LEDs, the sodium wash of the highways \u2014 and we wanted every frame to feel like you could reach out and touch the wet tarmac.',
+      'When we set out to shoot 3 Men & 1 Politician, the brief was simple and terrifying: make the city itself the co-star. Nairobi at night is a riot of colour \u2014 matatu strips, shopfront LEDs, the sodium wash of the highways \u2014 and we wanted every frame to feel like you could reach out and touch the wet tarmac.',
       'We built the look around practical light. Rather than flooding locations with our own units, we chased existing sources: neon signage, phone screens, the blue spill of a fridge in a late-night duka. Where we needed to add, we hid small RGB tubes just out of frame and dialled them to match the ambient colour temperature.',
       'The rain was the final ingredient. A modest rain tower and a lot of patience turned ordinary streets into mirrors, doubling every light source and giving the grade something to bite into. By the time we reached the edit, half the mood was already baked into the negative.',
       'The lesson, as always: the best cinematography on a Kenyan budget is observational. The city already glows \u2014 our job was to shape that glow, not fight it.',
@@ -85,23 +85,23 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: 'editing-maridadi-fashion-drama',
-    title: 'Cutting Maridadi: rhythm, runway and the art of the reveal',
-    excerpt: 'Eight episodes of Nairobi fashion week meant learning to edit like a stylist \u2014 fast, bold and never boring.',
+    slug: 'editing-dj-afro-to-madagascar',
+    title: 'Cutting DJ Afro: rhythm, spectacle and the art of the drop',
+    excerpt: 'Eight episodes of 2055 meant learning to edit like a DJ \u2014 fast, bold and never boring.',
     author: 'Sanaa Kariuki', authorRole: 'Head of Series',
     date: '2025-04-15', readMins: 5, category: 'Craft', cover: '/images/blog/blog-05.webp',
-    tags: ['Editing', 'Series', 'Fashion'],
+    tags: ['Editing', 'Series', 'Science fiction'],
     body: [
-      'A fashion drama lives or dies in the cut. Maridadi had glamour, secrets and a lot of very fast talking \u2014 my job was to make sure the audience never caught their breath.',
-      'We built each episode around a reveal: a design, a betrayal, a look walking the runway. Everything before it is setup; everything after is fallout. Once you find that spine, the pacing writes itself.',
-      'I cut the runway sequences to the music first, then hung the drama off the beats. It\u2019s the closest editing gets to choreography.',
+      'A science-fiction series lives or dies in the cut. DJ Afro: To Madagascar had spectacle, money and a lot of very fast talking \u2014 my job was to make sure the audience never caught their breath.',
+      'We built each episode around a drop: a reveal, a betrayal, a helicopter coming through the smoke. Everything before it is setup; everything after is fallout. Once you find that spine, the pacing writes itself.',
+      'I cut the club sequences to the music first, then hung the drama off the beats. It\u2019s the closest editing gets to choreography.',
     ],
   },
   {
     slug: 'documentary-sound-first',
     title: 'Sound-first documentary: how Ngoma found its rhythm',
     excerpt: 'Why we recorded the music before we shot a single frame \u2014 and let the beat lead the edit.',
-    author: 'Otieno Odhiambo', authorRole: 'Head of Documentary',
+    author: 'Dennis Githua', authorRole: 'Head of Documentary',
     date: '2025-03-28', readMins: 6, category: 'Craft', cover: '/images/blog/blog-06.webp',
     tags: ['Documentary', 'Sound', 'Music'],
     body: [

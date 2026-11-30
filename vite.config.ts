@@ -6,6 +6,12 @@ import react from '@vitejs/plugin-react';
 export default defineConfig({
   base: '/',
   plugins: [react()],
+  // Cache-busting token for /public art assets (see src/types.ts) — changes every build
+  // so browsers/CDN fetch fresh posters/backdrops instead of serving stale cached bytes
+  // under the same unchanged filename.
+  define: {
+    __ART_BUILD__: JSON.stringify(String(Date.now())),
+  },
   build: {
     outDir: 'dist',
     sourcemap: false,

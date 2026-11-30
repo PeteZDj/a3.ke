@@ -15,7 +15,7 @@ export function Poster({ film, className }: { film: Film; className?: string }) 
       loading="lazy"
       onError={() => {
         setSrc((current) => {
-          if (current.endsWith('.webp')) return POSTER_SVG(film.slug);
+          if (current.includes('.webp')) return POSTER_SVG(film.slug);
           if (current.endsWith('.svg')) return artworkDataUri(film, 'poster');
           return current;
         });
